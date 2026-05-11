@@ -1,0 +1,221 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background: #0a0a0a;
+    color: #fff;
+}
+
+.sessão{
+    padding: 60px 50px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 50px;
+}
+
+ul{
+    display: flex;
+    gap: 50px;
+    list-style:none;
+}
+
+.principal{
+    display: flex;
+    align-items:center ;
+    padding: 0 50px;
+    min-height: 85vh;
+}
+
+.principal h1{
+    font-size: 80px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    letter-spacing: -2px;
+}
+
+.principal h1 span {
+    color: #b07a92;
+}
+
+.botão{
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #b07a92;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.titulo-sessão{
+    font-size: 60px;
+    margin-bottom: 60px;
+    position: relative;
+}
+
+.titulo-sessão::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -15px;
+    width: 100px;
+    height: 4px;
+    background-color: #b07a92;
+}
+
+.grade-Projectos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); 
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.card-Projectos{
+    background: #0d0606;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.Info--Projectos{
+    padding: 20px;
+}
+
+.Info--Projectos h3{
+    margin-bottom: 10px;
+}
+
+.Info--Projectos p {
+    color: #bbb;
+    margin-bottom: 15px;
+}
+
+.img-Projetos{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.Sobre{
+    display: grid;
+    grid-template-columns:1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    max-width: 1200px;
+}
+
+.img-Sobre{
+    width: 100%;
+    background: #0d0606;
+    border-radius: 10px;
+}
+
+.habilidades{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.tag-habilidades{
+    background-color: #7d6470;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.botoes-contacto{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    max-width: 800px; 
+    margin: 0 auto;
+}
+
+.botao-contacto{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 25px;
+    border-radius: 10px;
+    min-width: 180px;
+    text-decoration: none;
+    color: white;
+}
+
+.WhatsApp{ background-color: #1bc846; }
+.Linkdlien{ background-color: #6589c4; }
+.Email{ background-color: #ed4806; }
+.Github{ background-color: #272827; }
+
+.footer{
+    padding: 20px 5%;
+    text-align: center;
+}
+
+.efeito-cursor{
+    cursor: pointer;
+    transition: transform 0.4s ease-in-out;
+}
+.efeito-cursor:hover{
+    transform: translate(-10px);
+
+}
+
+.cursor {
+    pointer-events: none;
+    position: fixed;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background-color: #85063f;
+    z-index: 99; 
+    transform: translate(-50%, -50%);
+    transition: transform 0.1s ease; /* Opcional: para um movimento mais suave */
+}
+
+img{
+    max-width:100%;
+    height: auto ;
+}
+@media (max-width: 768px)
+{
+    header
+    {
+        padding: 20px;
+
+    }
+
+    ul
+    {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+
+    .principal h1
+    {
+        font-size: 30px;
+
+    }
+
+ .sessão
+ {
+    padding: 60px 20px;
+    
+ }
+
+
+body{
+    background-color:#9d2e09;
+     }
+}

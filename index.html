@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfolio | Eunice Matias Afonso</title>
+</head>
+<body>
+    <header>
+        <ul>
+            <li><a>Home</a></li>
+            <li><a>Projectos</a></li>
+            <li><a>Sobre</a></li>
+            <li><a>Contacto</a></li>
+        </ul>
+    </header>
+
+    <section class="principal"> 
+        <div> 
+            <h1> Ola, eu sou a <span>Eunice</span> </h1>
+            <p> Engenheira com foco em Desenvolvimento Front-end, dedicada a criar interfaces funcionais e escaláveis utilizando HTML, CSS e JavaScript. Especialista em Suporte e Releases, uno o rigor técnico à agilidade na resolução de falhas para entregar experiências de utilizador impecáveis.</p>
+            <a class="botão efeito-cursor">Ver Projectos</a>
+        </div>
+    </section>
+
+    <section class="sessão">
+        <h2 class="titulo-sessão">Projectos</h2>
+            
+        <div class="grade-Projectos">
+            <!-- Projeto 1 -->
+            <div class="card-Projectos">
+                <img class="img-Projetos" src="./img/jw.img.png" alt="img jw">
+                <div class="Info--Projectos">
+                    <h3>Site JW</h3>
+                    <p>Site jw utilizando várias linguagens de programação.</p>
+                    <a class="botão efeito-cursor">Ver Projecto 🠖</a>
+                </div>
+            </div>
+
+            <!-- Projeto 2 -->
+            <div class="card-Projectos">
+                <img class="img-Projetos" src="./img/ProAcademi..png" alt="img ProAcademi">
+                <div class="Info--Projectos">
+                    <h3>ProAcademi</h3>
+                    <p>Site Proacademi utilizando várias linguagens de programação.</p>
+                    <a class="botão efeito-cursor">Ver Projecto 🠖</a>
+                </div>
+            </div>
+
+            <!-- Projeto 3 -->
+            <div class="card-Projectos">
+                <img class="img-Projetos" src="./img/Hackthons.png" alt="img Hackthons">
+                <div class="Info--Projectos">
+                    <h3>Hackathons</h3>
+                    <p>Site Hackathons utilizando várias linguagens de programação.</p>
+                    <a class="botão efeito-cursor">Ver Projecto 🠖</a>
+                </div>
+            </div>
+        </div> 
+    </section>
+
+    <section class="sessão">
+        <h2 class="titulo-sessão">Sobre mim</h2>
+        <div class="Sobre">
+            <img class="img-Sobre" src="img/WhatsApp Image 2026-05-01 at 05.24.35.jpeg" alt="Foto de perfil">
+            <div class="Conteudo-sobre">
+                <h2>Desenvolvedora com paixão por soluções digitais</h2>
+                <p>Ola, minha abordagem e anos de experiencia me permite criar e recriar projectos com escopo social e de negocio impactantes.</p>
+                <div class="habilidades">
+                    <span class="tag-habilidades">JavaScript</span>
+                    <span class="tag-habilidades">Html e CSS</span>
+                    <span class="tag-habilidades">Outsystems</span>
+                    <span class="tag-habilidades">Gestão de releases</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sessão">
+        <div class="botoes-contacto">
+            <a href="https://wa.link/znlv27" class="botao-contacto WhatsApp efeito-cursor">
+                <span>WhatsApp</span>
+            </a>
+            <a href="https://www.linkedin.com/in/eunice-matias-afonso-161a97119/" class="botao-contacto Linkdlien efeito-cursor">
+                <span>LinkedIn</span>
+            </a>
+            <a href="mailto:euniframatias295@gmail.com" class="botao-contacto Email efeito-cursor">
+                <span>Email</span>
+            </a>
+            <a href="https://github.com/" class="botao-contacto Github efeito-cursor">
+                <span>GitHub</span>
+            </a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p> ©2026 Eunice Matias Afonso</p>
+    </footer>
+    <div class="cursor"></div>
+</body>
+<script>
+    // dessa vez vai ser 'querySelector' com 'e' e o ponto '.' para indicar classe
+    const cursor = document.querySelector('.cursor');
+
+    document.addEventListener('mousemove', function(info) {
+        
+        if (cursor) {
+            cursor.style.left = info.clientX + 'px';
+            cursor.style.top = info.clientY + 'px';
+        }
+    });
+</script>
+</html>
+
